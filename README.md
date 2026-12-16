@@ -300,3 +300,10 @@ Report bugs via https://github.com/jaydenglien/kokoro-tts/issues
 ## 📄 License
 ![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 [MIT](https://opensource.org/licenses/MIT)
+
+
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
+MIT © https://github.com/jaydenglien
+> If useful, please ⭐ Star.
