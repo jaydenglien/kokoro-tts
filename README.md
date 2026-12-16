@@ -307,3 +307,28 @@ Report bugs via https://github.com/jaydenglien/kokoro-tts/issues
 [MIT](https://opensource.org/licenses/MIT)
 MIT © https://github.com/jaydenglien
 > If useful, please ⭐ Star.
+
+
+## Performance Tips
+
+### JVM Flags (Production)
+```
+-XX:+UseG1GC -XX:MaxGCPauseMillis=200
+-Xms2g -Xmx2g -XX:+AlwaysPreTouch
+-XX:+UseStringDeduplication
+```
+
+### Database
+- Use connection pool (HikariCP): `maximum-pool-size=4*CPU-cores`
+- Add composite indexes for multi-column filters
+- Avoid `SELECT *` — use projections
+
+### Caching
+- Cache list results, not individual items
+- TTL > 60s for rarely-changing data
+- Use local L1 + distributed L2 (see [Caching Strategy](#caching))
+
+### Profiling
+- Async-profiler: `./profiler.sh -e cpu -f cpu.html <pid>`
+- Micrometer metrics + Grafana dashboards
+- JFR on suspect endpoints
