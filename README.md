@@ -332,3 +332,17 @@ MIT © https://github.com/jaydenglien
 - Async-profiler: `./profiler.sh -e cpu -f cpu.html <pid>`
 - Micrometer metrics + Grafana dashboards
 - JFR on suspect endpoints
+
+
+## Project Stats
+
+![Stars](https://img.shields.io/github/stars/jaydenglien/kokoro-tts?style=social)
+![Forks](https://img.shields.io/github/forks/jaydenglien/kokoro-tts?style=social)
+![Contributors](https://img.shields.io/github/contributors/jaydenglien/kokoro-tts)
+![Issues](https://img.shields.io/github/issues/jaydenglien/kokoro-tts)
+![PRs](https://img.shields.io/github/issues-pr/jaydenglien/kokoro-tts)
+
+![Build Status](https://img.shields.io/github/actions/workflow/status/jaydenglien/kokoro-tts/ci.yml/main)
+![Coverage](https://img.shields.io/codecov/c/github/jaydenglien/kokoro-tts/main)
+![Last Commit](https://img.shields.io/github/last-commit/jaydenglien/kokoro-tts)
+![License](https://img.shields.io/github/license/jaydenglien/kokoro-tts)
